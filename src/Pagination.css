@@ -1,0 +1,55 @@
+/* PAGINATION WRAPPER */
+.pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 40px 0;
+  width: 100%;
+}
+
+/* PAGINATION BUTTON */
+.circle-btn {
+  min-width: 40px;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 8px;               /* rectangle with soft corners */
+  border: 1px solid #d0d5dd;
+  background: #ffffff;
+  color: #344054;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* HOVER */
+.circle-btn:hover:not(:disabled) {
+  background: #f2f4f7;
+  border-color: #cbd5e1;
+}
+
+/* ACTIVE PAGE */
+.circle-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+/* DISABLED */
+.circle-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: #f9fafb;
+  border-color: #e5e7eb;
+}
+
+/* ARROW BUTTONS */
+.circle-btn:first-child,
+.circle-btn:last-child {
+  font-size: 18px;
+  font-weight: 600;
+}

@@ -1,0 +1,29 @@
+.search-results-page {
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  background: #f8f8f8;
+}
+
+.search-results-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.search-result-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  width: 220px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.not-found-text {
+  margin-top: 20px;
+  font-size: 18px;
+  text-align: center;
+  color: #555;
+}

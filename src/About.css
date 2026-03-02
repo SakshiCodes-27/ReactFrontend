@@ -1,0 +1,24 @@
+.about-section {
+  background-color: #fff8f0; /* light warm color */
+   min-height: 100vh;  
+}
+
+.about-section h2 {
+  font-family: 'Segoe UI', sans-serif;
+  color: #d35400;
+}
+
+.about-section h4 {
+  color: #c0392b;
+  margin-bottom: 15px;
+}
+
+.about-section p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.about-section .btn {
+  margin-top: 10px;
+}

@@ -1,0 +1,86 @@
+/* Main container */
+.cart-page-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 10px;
+}
+
+/* Cart item card */
+.cart-item-card {
+  display: flex;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background: #ffffff;
+  transition: 0.2s;
+}
+
+.cart-item-card:hover {
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Item image */
+.cart-item-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+/* Quantity buttons */
+.qty-btn {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  font-size: 14px;
+}
+
+/* Order summary */
+.order-summary-box {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 20px;
+}
+
+/* Summary rows */
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Discount buttons */
+.discount-buttons button {
+  background: #007bff;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 5px;
+  border: none;
+  margin-right: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.discount-buttons button:hover {
+  background: #0056b3;
+}
+
+.discount-message {
+  margin-top: 8px;
+  font-weight: 600;
+  color: #28a745;
+}
