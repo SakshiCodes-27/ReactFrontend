@@ -7,6 +7,9 @@ function Order() {
 
   const { orders, loading, error } = useSelector((state) => state.orders);
 
+  // ✅ ADDED: get logged-in user
+  const user = JSON.parse(localStorage.getItem("user"));
+
   useEffect(() => {
     dispatch(getAllOrders());
   }, [dispatch]);
@@ -15,7 +18,6 @@ function Order() {
     <>
       <div className="container mt-4">
 
-        {/* 🖤 Heading with 🔴 Red underline */}
         <div className="text-center mb-4">
           <h2
             style={{
@@ -50,8 +52,11 @@ function Order() {
 
             return (
               <div key={index} className="card mb-3 p-3 shadow-sm">
-                <h5>{order.customerName}</h5>
-                <p>Address: {order.customerAddress}</p>
+
+                {/* if order doesn't have name show logged-in user */}
+                <h5>{order.customerName || user?.username}</h5>
+
+                <p>Address: {order.customerAddress || user?.address}</p>
                 <p>Date: {new Date(order.createdAt).toLocaleString()}</p>
 
                 <table className="table">

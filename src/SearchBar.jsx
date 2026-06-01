@@ -51,9 +51,7 @@ const SearchBar = () => {
   return (
     <>
       <div className="search-bar-container">
-        <div className="logo">
-          <img src="/foody.png" alt="Logo" />
-        </div>
+       
 
         <div className="search-container">
           <input

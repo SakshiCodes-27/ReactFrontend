@@ -4,10 +4,10 @@
   width: 100%;
   max-width: 100%;
   margin: 0 auto;
+  height: 50px;
 
   /* Adjusted padding: top + bottom */
-  padding: 90px 24px 50px; /* half the original height for background image */
-
+padding: 40px 24px 30px; 
   display: flex;
   justify-content: center; /* searchbar still centered horizontally */
   align-items: center;     /* center vertically */

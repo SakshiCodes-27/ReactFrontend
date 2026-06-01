@@ -22,6 +22,10 @@ const AuthForm = ({ closeModal }) => {
         const result = await dispatch(loginUser(data));
 
         if (loginUser.fulfilled.match(result)) {
+
+          // ✅ ADDED: store logged-in user in localStorage
+          localStorage.setItem("user", JSON.stringify(result.payload.user));
+
           Swal.fire({
             icon: "success",
             title: `Welcome, ${result.payload.user.username}!`,
@@ -78,7 +82,6 @@ const AuthForm = ({ closeModal }) => {
         padding: "20px",
       }}
     >
-      {/* Blur overlay */}
       <div
         style={{
           position: "absolute",
@@ -92,7 +95,6 @@ const AuthForm = ({ closeModal }) => {
         }}
       ></div>
 
-      {/* Form container */}
       <div
         style={{
           width: "400px",

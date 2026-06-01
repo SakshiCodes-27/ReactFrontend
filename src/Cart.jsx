@@ -59,9 +59,12 @@ function Cart() {
       return;
     }
 
+    // ✅ ADDED: get logged-in user from localStorage
+    const user = JSON.parse(localStorage.getItem("user"));
+
     const orderData = {
-      customerName: "Customer Name",
-      customerAddress: "Customer Address",
+      customerName: user?.username || "Customer Name",
+      customerAddress: user?.address || "Customer Address",
       items: cart,
       totalPrice: finalAmount,
       date: new Date().toISOString(),
@@ -267,5 +270,4 @@ function Cart() {
   );
 }
 
-export default Cart;   
-
+export default Cart;

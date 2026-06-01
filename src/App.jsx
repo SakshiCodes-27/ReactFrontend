@@ -1,5 +1,3 @@
-
-
 import React from "react";
 import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
 import { useSelector } from "react-redux";
@@ -26,6 +24,17 @@ function App() {
   const cartItems = useSelector((state) => state.cart.items);
   const cartCount = cartItems.reduce((total, item) => total + item.quantity, 0);
 
+  // ✅ LOGOUT FUNCTION ADDED
+  const handleLogout = () => {
+    const confirmLogout = window.confirm("Are you sure you want to logout?");
+    
+    if (confirmLogout) {
+      localStorage.removeItem("user");
+      alert("Logged out successfully!");
+      window.location.href = "/login";
+    }
+  };
+
   return (
     <BrowserRouter>
       {/* ✅ Search bar */}
@@ -42,6 +51,11 @@ function App() {
 
       {/* ✅ Navbar */}
       <nav className="navbar d-flex justify-content-between align-items-center px-3 bg-light">
+
+        <div className="navbar-logo">
+          <img src="/foody.png" alt="Logo" />
+        </div>
+
         <div className="nav-links d-flex gap-3">
           <Link className="text-dark fw-bold text-decoration-none" to="/">
             🏠Home
@@ -70,12 +84,19 @@ function App() {
           <Link className="text-dark fw-bold text-decoration-none" to="/cart">
             🛒Cart ({cartCount})
           </Link>
-           <Link className="text-dark fw-bold text-decoration-none" to="/login">
+          <Link className="text-dark fw-bold text-decoration-none" to="/login">
             👤Login
           </Link>
+
+          <button
+            onClick={handleLogout}
+            className="btn btn-danger fw-bold"
+          >
+            Logout
+          </button>
         </div>
       </nav>
- 
+
       {/* ✅ Routes */}
       <Routes>
         <Route path="/" element={<Home />} />

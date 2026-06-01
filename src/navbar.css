@@ -3,7 +3,7 @@
   top: 0;
   z-index: 3000;
   background: rgba(244, 244, 242, 0.95);
-  padding: 14px 40px;
+  padding: 10px 30px;
 
   display: flex;
   align-items: center;
@@ -44,4 +44,16 @@
 
 .nav-links a:hover::after {
   width: 100%;
+}
+/* ===== NAVBAR LOGO ===== */
+.navbar-logo img {
+  width: 150px;
+  height: 80px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+/* Remove margin-left auto so links don't push everything right */
+.nav-links {
+  margin-left: 40px;   /* space between logo and links */
 }
