@@ -101,3 +101,30 @@ h2.text-center {
   background: rgba(0, 204, 102, 0.08); /* soft highlight */
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
 }
+.pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.circle-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.circle-btn.active {
+  background: #00cc66;
+  color: white;
+}
+
+.circle-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

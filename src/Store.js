@@ -15,7 +15,7 @@ export const placeOrder = createAsyncThunk(
       );
       return res.data;
     } catch (err) {
-      return thunkAPI.rejectWithValue(err.rnnesponse?.data?.message || "Failed to place order");
+      return thunkAPI.rejectWithValue(err.response?.data?.message || "Failed to place order");
     }
   }
 );
